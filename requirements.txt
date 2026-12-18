@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu; sys_platform == "linux"
+torch; sys_platform != "linux"
+streamlit>=1.45
+numpy
+pandas
+matplotlib
+pillow
+gymnasium
+stable-baselines3
+sb3-contrib
